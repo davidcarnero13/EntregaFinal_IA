@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Hotel IA Experience</title>
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Lato&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+<style>
+    body {
+      margin: 0;
+      font-family: 'Lato', sans-serif;
+    }
+
+    h1, h2 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .section {
+      padding: 60px;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 400px;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    }
+
+    img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    /* SECCIONES */
+
+    .minimalista {
+      background-color: #F5F5F5;
+      color: #333;
+    }
+
+    .rustico {
+      background-color: #6B4F4F;
+      color: white;
+    }
+
+    .estandar {
+      background-color: #00B4D8;
+      color: white;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: black;
+      color: white;
+    }
+
+    button:hover {
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- PORTADA -->
+  <header class="hero">
+  <div class="overlay">
+    <h1>Hotel IA Experience</h1>
+    <p>Descubrí habitaciones únicas generadas con inteligencia artificial</p>
+    <a href="#minimalista">
+      <button>Explorar habitaciones</button>
+    </a>
+  </div>
+</header>
+  <div class="sub-hero">
+    <h1>Hotel IA Experience</h1>
+<p>Habitaciones generadas con inteligencia artificial</p>
+  </div>
+  
+  <!-- MINIMALISTA -->
+  <div class="section minimalista">
+    <h2>Habitación Minimalista</h2>
+
+    <div class="card">
+      <img src="imagenes/minimalist.png" alt="Habitación IA">
+      <p>Diseño simple, limpio y moderno. Ideal para relajarse.</p>
+      <p><strong>$120 / noche</strong></p>
+      <audio controls>
+    <source src="audios/ElevenLabs_minimalista.mp3" type="audio/mpeg">
+      </audio>
+      <button>Reservar</button>
+    </div>
+
+  </div>
+
+  <!-- RUSTICO -->
+  <div class="section rustico">
+    <h2>Habitación Rústica</h2>
+
+    <div class="card">
+      <img src="imagenes/rustic.png" alt="Habitación IA">
+      <p>Ambiente cálido con madera y estilo natural.</p>
+      <p><strong>$90 / noche</strong></p>
+      <audio controls>
+    <source src="audios/ElevenLabs_rustica.mp3" type="audio/mpeg">
+      </audio>
+      <button>Reservar</button>
+    </div>
+
+  </div>
+
+  <!-- ESTANDAR -->
+  <div class="section estandar">
+    <h2>Habitación Estándar</h2>
+
+    <div class="card">
+      <img src="imagenes/simple.png" alt="Habitación IA">
+      <p>Comodidad y funcionalidad a buen precio.</p>
+      <p><strong>$70 / noche</strong></p>
+      <audio controls>
+    <source src="audios/ElevenLabs_estandar.mp3" type="audio/mpeg">
+      </audio>
+      <button>Reservar</button>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div class="section" style="background:black; color:white;">
+    <p>Proyecto realizado con IA | 2026</p>
+  </div>
+
+</body>
+</html>
